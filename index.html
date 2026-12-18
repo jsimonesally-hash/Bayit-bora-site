@@ -94,12 +94,17 @@
     .manifesto-copy p { font-size: 18px; line-height: 1.8; color: #514b43; margin: 0 0 24px; }
     .manifesto-kicker { font-family: 'Space Mono', monospace; letter-spacing: .18em; text-transform: uppercase; font-size: 10px; color: #9d7448; margin-bottom: 18px; }
 
-    .speakeasy {
+    .atelier {
       padding: 120px 6vw; background: #111110; color: var(--cream);
     }
     .section-head { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 44px; }
     .section-title { font-size: clamp(44px, 6vw, 80px); line-height: .95; max-width: 760px; }
     .section-note { max-width: 360px; color: #b9afa1; line-height: 1.7; font-size: 16px; font-family: 'Fraunces', serif; font-weight: 500; letter-spacing: -.02em; }
+    .framework-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+    .framework-list li { border-top: 1px solid var(--line); padding: 24px 0; color: #c6bcae; font-size: 16px; line-height: 1.7; }
+    .framework-list strong { color: var(--cream); font-family: 'Fraunces', serif; font-size: 21px; font-weight: 600; }
+    .atelier-copy { max-width: 900px; margin-top: 28px; color: #b9afa1; font-size: 16px; line-height: 1.8; }
+    .atelier-copy p { margin: 0 0 18px; }
 
     .mission { background: #efe9dd; color: #151514; padding: 120px 6vw; }
     .mission-grid { display: flex; justify-content: center; align-items: center; text-align: center; padding: 0 10%; }
@@ -170,8 +175,9 @@
       .hero { padding: 120px 22px 70px; }
       .hero h1 { font-size: 44px; }
       .hero p { font-size: 16px; }
-      .manifesto, .speakeasy, .mission, .notes, .shop, .press { padding: 80px 22px; }
+      .manifesto, .atelier, .mission, .notes, .shop, .press { padding: 80px 22px; }
       .manifesto-title, .section-title, .mission-copy h2, .press-title { font-size: 44px; }
+      .framework-list { grid-template-columns: 1fr; }
       .reveal-copy { padding: 28px; }
       .reveal-title { font-size: 34px; }
       .shop-head, .section-head { display: block; }
@@ -190,7 +196,7 @@
       </div>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#manifesto">Manifesto</a> 
-        <a href="#speakeasy">The Atelier</a> 
+        <a href="#atelier">The Atelier</a>
         <a href="#shop">First Mint</a>
         <a href="#notes">Notes</a> 
         <button id="walletConnectBtn" class="btn" style="padding: 6px 12px; margin-left: 14px; font-size: 9px; border-color: var(--gold); color: var(--gold);">
@@ -208,7 +214,7 @@
           <h1>A House for the <span id="rotatingWord" class="rotating-word" aria-live="polite">Creator</span> in You</h1>
           <p> Transparent, Supportive, and Accumulative Tasteholders.  </p>
           <div class="hero-actions">
-            <a href="#speakeasy" class="btn dark">Find the door</a> 
+            <a href="#atelier" class="btn dark">Find the door</a>
             <a href="#manifesto" class="btn">Read the signal</a>
           </div>
         </div>
@@ -225,21 +231,28 @@
 
 <p>By combining decentralized architecture with physical craftsmanship, Bayit Bora bridges the digital and tactile worlds, with one aspect serving as an immutable archive dedicated to safeguarding cultural heritage against erasure and algorithmic censorship.</p>
 
-<h3 style="font-family: 'Fraunces', serif; font-size: 24px; font-weight: 600; margin: 32px 0 20px; letter-spacing: -.03em;">Our Architectural Framework</h3>
-
-<ul style="list-style: none; padding: 0; margin: 0;">
-  <li style="margin-bottom: 16px;"><strong>Tangible Stewardship:</strong> A strictly capped collection of 100,000 foundational NFTs, each intrinsically linked to physical artwork and tangible artifacts, ensuring digital ownership translates into real-world presence.</li>
-  <li style="margin-bottom: 16px;"><strong>Epoch-Bound Utility:</strong> An issuance of 200,000 dynamic micro-tokens that expire per holder, designed to cultivate active participation, circulate influence, and prevent speculative stagnation.</li>
-  <li style="margin-bottom: 16px;"><strong>Algorithmic Equity:</strong> Proprietary smart contract mechanics engineered to distribute reach and revenue fairly, ensuring artists designated as narrative risks are compensated directly rather than suppressed by centralized recommendation engines.</li>
-  <li style="margin-bottom: 16px;"><strong>Community DAO Fund:</strong> Creators retain the majority of sales, while the remaining balance feeds a collective fund managed by the community to prioritize high-impact cultural preservation.</li>
-</ul>
-
-<p>Our proprietary smart contracts are currently in active development to ensure that influence serves the creators of culture, not the platforms that host them.</p>
-
-<p>Follow our inaugural drops on TikTok and X as we reveal the framework for physical-to-digital stewardship.</p>
 </div>
   </div>
 </section>
+
+      <section id="atelier" class="atelier">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">The Atelier</div>
+            <h2 class="section-title">Our Architectural Framework</h2>
+          </div>
+        </div>
+        <ul class="framework-list">
+          <li><strong>Tangible Stewardship:</strong> A strictly capped collection of 100,000 foundational NFTs, each intrinsically linked to physical artwork and tangible artifacts, ensuring digital ownership translates into real-world presence.</li>
+          <li><strong>Epoch-Bound Utility:</strong> An issuance of 200,000 dynamic micro-tokens that expire per holder, designed to cultivate active participation, circulate influence, and prevent speculative stagnation.</li>
+          <li><strong>Algorithmic Equity:</strong> Proprietary smart contract mechanics engineered to distribute reach and revenue fairly, ensuring artists designated as narrative risks are compensated directly rather than suppressed by centralized recommendation engines.</li>
+          <li><strong>Community DAO Fund:</strong> Creators retain the majority of sales, while the remaining balance feeds a collective fund managed by the community to prioritize high-impact cultural preservation.</li>
+        </ul>
+        <div class="atelier-copy">
+          <p>Our proprietary smart contracts are currently in active development to ensure that influence serves the creators of culture, not the platforms that host them.</p>
+          <p>Follow our inaugural drops on TikTok and X as we reveal the framework for physical-to-digital stewardship.</p>
+        </div>
+      </section>
 
       <!-- IN THE MARKET (STRICTLY YOUR 2 SCANNED PIECES) -->
       <section id="shop" class="shop">
