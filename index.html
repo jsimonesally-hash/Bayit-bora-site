@@ -59,6 +59,14 @@
       font-family: 'Fraunces', serif; font-weight: 600; letter-spacing: -.06em; margin: 0;
     }
     .hero h1 { font-size: clamp(48px, 7vw, 92px); line-height: .95; max-width: 1000px; }
+    .rotating-word {
+      display: inline-block;
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    .rotating-word.changing {
+      opacity: 0;
+      transform: translateY(8px);
+    }
     .hero p { max-width: 560px; font-size: 18px; line-height: 1.7; color: #ddd4c7; margin: 26px 0 0; }
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
     .btn {
@@ -197,7 +205,7 @@
         <div class="hero-overlay"></div>
         <div class="hero-content">
           <div class="eyebrow">Somewhere between signal and shelter</div>
-          <h1> A House for the C(u)r(e)(a)tor in You </h1>
+          <h1>A House for the <span id="rotatingWord" class="rotating-word" aria-live="polite">creator</span> in You</h1>
           <p> Transparent, Supportive, and Accumulative Tasteholders.  </p>
           <div class="hero-actions">
             <a href="#speakeasy" class="btn dark">Find the door</a> 
@@ -330,6 +338,22 @@
   </div>
 
   <script>
+    const rotatingWord = document.getElementById('rotatingWord');
+    const rotatingWords = ['creator', 'curator', 'cultivator', 'cure'];
+    let rotatingWordIndex = 0;
+
+    if (rotatingWord) {
+      window.setInterval(() => {
+        rotatingWord.classList.add('changing');
+
+        window.setTimeout(() => {
+          rotatingWordIndex = (rotatingWordIndex + 1) % rotatingWords.length;
+          rotatingWord.textContent = rotatingWords[rotatingWordIndex];
+          rotatingWord.classList.remove('changing');
+        }, 250);
+      }, 2200);
+    }
+
     const modal = document.getElementById('noteModal');
     const modalCloseBtn = document.getElementById('modalCloseBtn');
     const modalImg = document.getElementById('modalImage');
